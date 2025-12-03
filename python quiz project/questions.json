@@ -1,0 +1,204 @@
+[
+    {
+        "question": "Which data type is immutable in Python?",
+        "A": "List",
+        "B": "Dictionary",
+        "C": "Tuple",
+        "D": "Set",
+        "answer": "C"
+    },
+    {
+        "question": "Which keyword is used to define a function in Python?",
+        "A": "func",
+        "B": "def",
+        "C": "function",
+        "D": "lambda",
+        "answer": "B"
+    },
+    {
+        "question": "What is the output of 3 * 2 ** 2?",
+        "A": "12",
+        "B": "16",
+        "C": "7",
+        "D": "3",
+        "answer": "A"
+    },
+    {
+        "question": "Which of the following is a Python loop?",
+        "A": "repeat",
+        "B": "loop",
+        "C": "for",
+        "D": "iterate",
+        "answer": "C"
+    },
+    {
+        "question": "Which operator is used for floor division?",
+        "A": "/",
+        "B": "//",
+        "C": "%",
+        "D": "**",
+        "answer": "B"
+    },
+    {
+        "question": "What is the output of: print(type([]))?",
+        "A": "<class 'tuple'>",
+        "B": "<class 'list'>",
+        "C": "<class 'set'>",
+        "D": "<class 'dict'>",
+        "answer": "B"
+    },
+    {
+        "question": "Which method is used to add an element to a list?",
+        "A": "insert()",
+        "B": "append()",
+        "C": "add()",
+        "D": "push()",
+        "answer": "B"
+    },
+    {
+        "question": "What is the correct file extension for Python files?",
+        "A": ".pt",
+        "B": ".p",
+        "C": ".py",
+        "D": ".python",
+        "answer": "C"
+    },
+    {
+        "question": "Which keyword is used to create a class in Python?",
+        "A": "class",
+        "B": "struct",
+        "C": "object",
+        "D": "create",
+        "answer": "A"
+    },
+    {
+        "question": "Which loop will always execute at least once?",
+        "A": "for loop",
+        "B": "while loop",
+        "C": "do-while loop",
+        "D": "repeat-until",
+        "answer": "C"
+    },
+    {
+        "question": "Which operator is used for exponentiation in Python?",
+        "A": "^",
+        "B": "**",
+        "C": "^^",
+        "D": "//",
+        "answer": "B"
+    },
+    {
+        "question": "What does len() return?",
+        "A": "Number of arguments",
+        "B": "Number of items",
+        "C": "Type of object",
+        "D": "Size in bytes",
+        "answer": "B"
+    },
+    {
+        "question": "Which of these is NOT a Python data type?",
+        "A": "list",
+        "B": "map",
+        "C": "tuple",
+        "D": "set",
+        "answer": "B"
+    },
+    {
+        "question": "Which of the following is used to define a block of code in Python?",
+        "A": "Brackets",
+        "B": "Indentation",
+        "C": "Semicolon",
+        "D": "Parentheses",
+        "answer": "B"
+    },
+    {
+        "question": "Which module is used for generating random numbers?",
+        "A": "math",
+        "B": "os",
+        "C": "time",
+        "D": "random",
+        "answer": "D"
+    },
+    {
+        "question": "What is the output of: 10 // 3?",
+        "A": "3",
+        "B": "3.33",
+        "C": "4",
+        "D": "0",
+        "answer": "A"
+    },
+    {
+        "question": "How do you start a comment in Python?",
+        "A": "//",
+        "B": "<!--",
+        "C": "#",
+        "D": "/* */",
+        "answer": "C"
+    },
+    {
+        "question": "What is the result of: bool(0)?",
+        "A": "True",
+        "B": "False",
+        "C": "0",
+        "D": "Error",
+        "answer": "B"
+    },
+    {
+        "question": "Which keyword is used for exception handling?",
+        "A": "try",
+        "B": "catch",
+        "C": "throw",
+        "D": "final",
+        "answer": "A"
+    },
+    {
+        "question": "What will print('Hello' * 3) output?",
+        "A": "HelloHelloHello",
+        "B": "Hello*3",
+        "C": "Hello 3 times",
+        "D": "Error",
+        "answer": "A"
+    },
+    {
+        "question": "Which data structure uses key-value pairs?",
+        "A": "List",
+        "B": "Tuple",
+        "C": "Dictionary",
+        "D": "Set",
+        "answer": "C"
+    },
+    {
+        "question": "Which function converts a string to an integer?",
+        "A": "str()",
+        "B": "int()",
+        "C": "float()",
+        "D": "chr()",
+        "answer": "B"
+    },
+    {
+        "question": "Which keyword is used to exit a loop?",
+        "A": "stop",
+        "B": "break",
+        "C": "exit",
+        "D": "return",
+        "answer": "B"
+    },
+    {
+        "question": "Which Python function displays output?",
+        "A": "write()",
+        "B": "display()",
+        "C": "print()",
+        "D": "show()",
+        "answer": "C"
+    },
+    {
+        "question": "Which function returns the largest value?",
+        "A": "big()",
+        "B": "max()",
+        "C": "largest()",
+        "D": "top()",
+        "answer": "B"
+    }
+]
+
+
